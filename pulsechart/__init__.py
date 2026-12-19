@@ -4,4 +4,5 @@ A tiny web app that turns time‑series logs into real‑time, shareable pulse c
 anomaly highlighting, aimed at SREs.
 """
 
+__all__ = []
 __version__ = "0.1.0"
