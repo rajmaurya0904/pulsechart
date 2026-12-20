@@ -24,7 +24,7 @@ pip install -e ".[dev]"
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+Only CSV input is supported, the output is a fixed SVG file, and there is no interactive UI.
 
 ## Development
 
